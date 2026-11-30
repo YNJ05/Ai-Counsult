@@ -26,8 +26,8 @@ A hybrid AI chatbot that intelligently routes questions to the right AI model. S
 
 1. **User sends message** → WebSocket to server
 2. **Judge analyzes** → Classifies as SIMPLE or COMPLEX
-3. **If SIMPLE** → Gemini responds directly (fast ⚡)
-4. **If COMPLEX** → 3 AI models run in parallel, responses are synthesized (🧠)
+3. **If SIMPLE** → Gemini responds directly 
+4. **If COMPLEX** → 3 AI models run in parallel, responses are synthesized
 5. **Final response** → Sent back to user with mode badge
 
 ---
