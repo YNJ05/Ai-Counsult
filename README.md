@@ -2,11 +2,6 @@
 
 A hybrid AI chatbot that intelligently routes questions to the right AI model. Simple questions get instant responses, while complex tasks are solved by a **Council of AI Models** (Gemini, GPT-4o, DeepSeek R1) working together.
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
-![FastAPI](https://img.shields.io/badge/FastAPI-WebSocket-009688?logo=fastapi)
-![License](https://img.shields.io/badge/License-MIT-green)
----
-
 ##  Architecture
 
 ```
