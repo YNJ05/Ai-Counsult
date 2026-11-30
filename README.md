@@ -1,24 +1,13 @@
-# 🧠 Ai-Counsult
+#  Ai-Counsult
 
 A hybrid AI chatbot that intelligently routes questions to the right AI model. Simple questions get instant responses, while complex tasks are solved by a **Council of AI Models** (Gemini, GPT-4o, DeepSeek R1) working together.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![FastAPI](https://img.shields.io/badge/FastAPI-WebSocket-009688?logo=fastapi)
 ![License](https://img.shields.io/badge/License-MIT-green)
-
 ---
 
-## ✨ Features
-
-- **⚡ Smart Routing** - Simple queries get instant Gemini responses
-- **🧠 AI Council** - Complex tasks use 3 AI models in parallel
-- **🔄 Real-time** - WebSocket-powered live chat
-- **📝 Markdown Support** - Code blocks, formatting, syntax highlighting
-- **🌙 Modern UI** - Dark theme with smooth animations
-
----
-
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────────┐     WebSocket      ┌─────────────────┐
@@ -51,7 +40,7 @@ A hybrid AI chatbot that intelligently routes questions to the right AI model. S
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Clone & Setup
 
